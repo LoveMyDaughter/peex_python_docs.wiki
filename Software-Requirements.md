@@ -220,7 +220,7 @@
 
 
 ## Elicitation techniques
-
+https://uk.myservername.com/top-10-most-common-requirements-elicitation-techniques
 
 
 
